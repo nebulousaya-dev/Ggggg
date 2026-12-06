@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "claudex",
+  "version": "${version}",
+  "name": "Claudex",
+  "description": "Помощник: подсветка и компас до дерева, еды, угля, железа, алмазов и других ресурсов.",
+  "authors": ["Claude"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.claudex.ClaudexMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
